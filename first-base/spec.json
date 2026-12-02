@@ -1,0 +1,532 @@
+{
+  "canonicalDoc": "astro-wisdom-site/first-base-web.md",
+  "version": "Base 1 · 1 December 2026",
+  "screens": [
+    {
+      "id": "H1",
+      "module": "Shared",
+      "title": "Home & module directory",
+      "layout": "home",
+      "fields": [],
+      "states": ["default", "tamil-locale"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 148, "text": "Editorial hero with single primary CTA into Guest Kundli (K1)." },
+        { "n": 2, "x": 58, "y": 392, "text": "Six named module cards (Kundli, Matching, Calculator, Stores, Numerology, Vasthu)." },
+        { "n": 3, "x": 58, "y": 620, "text": "Featured store products and category shortcuts linking to shop subdomain (S1/S2)." }
+      ]
+    },
+    {
+      "id": "H2",
+      "module": "Shared",
+      "title": "Sign in (Phone OTP + Google)",
+      "layout": "auth",
+      "fields": [
+        { "name": "countryCode", "label": "Country code", "type": "select", "required": true },
+        { "name": "phone", "label": "Mobile number", "type": "tel", "required": true },
+        { "name": "code", "label": "6-digit OTP code", "type": "numeric", "required": true }
+      ],
+      "states": ["phone-entry", "otp-verify", "google-sso", "invalid-code", "route-to-h3"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 175, "text": "Unified Sign in: Mobile + OTP (with country selector) OR Continue with Google." },
+        { "n": 2, "x": 58, "y": 310, "text": "No separate Create account screen; first-time login creates account automatically." },
+        { "n": 3, "x": 58, "y": 430, "text": "18+ & Terms/Privacy notice; routes new users to My profile (H3) or back to flow." }
+      ]
+    },
+    {
+      "id": "H3",
+      "module": "Shared",
+      "title": "My profile",
+      "layout": "account",
+      "fields": [
+        { "name": "fullName", "label": "Full name", "type": "text", "required": true },
+        { "name": "email", "label": "Email", "type": "email", "required": true },
+        { "name": "phone", "label": "Mobile number", "type": "tel", "required": true },
+        { "name": "gender", "label": "Gender (optional)", "type": "select", "required": false },
+        { "name": "city", "label": "City", "type": "text", "required": false }
+      ],
+      "states": ["populated", "incomplete-profile", "empty-profiles", "no-orders"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 185, "text": "Profile details form: logged-in users complete name, gender, and city here." },
+        { "n": 2, "x": 58, "y": 380, "text": "Saved birth profiles list with 'Regenerate chart' (K2)." },
+        { "n": 3, "x": 58, "y": 495, "text": "Numerology subscription status (N6) and Store orders (S6/S7)." }
+      ]
+    },
+    {
+      "id": "H5",
+      "module": "Shared",
+      "title": "Birth details",
+      "layout": "form-birth",
+      "fields": [
+        { "name": "name", "label": "Display name", "type": "text", "required": true },
+        { "name": "gender", "label": "Gender (optional)", "type": "select", "required": false },
+        { "name": "date", "label": "Birth date", "type": "date", "required": true },
+        { "name": "time", "label": "Local birth time", "type": "time", "required": "unless unknown" },
+        { "name": "unknown", "label": "Time unknown", "type": "checkbox", "required": false },
+        { "name": "place", "label": "Birthplace", "type": "autocomplete", "required": true }
+      ],
+      "states": ["default", "time-unknown", "ambiguous-place", "invalid-date", "tamil-wrap"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 215, "text": "Header with Saved Kundli shortcut, Full name, and segmented Gender pills (Male / Female / Prefer not to say)." },
+        { "n": 2, "x": 450, "y": 295, "text": "Birth time (optional) helper text + Time unknown toggle." },
+        { "n": 3, "x": 58, "y": 385, "text": "Place autocomplete with clear button disambiguates city/region/country and confirms IANA timezone." },
+        { "n": 4, "x": 58, "y": 470, "text": "Data-use notice when entering another person's birth details." }
+      ]
+    },
+    {
+      "id": "K1",
+      "module": "Kundli",
+      "title": "Create Kundli",
+      "layout": "k1",
+      "fields": [],
+      "states": ["guest-empty", "guest-prefilled", "signed-in-saved-profiles"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 195, "text": "Guest entry opens H5 birth details without requiring login first." },
+        { "n": 2, "x": 58, "y": 320, "text": "Shows Parashari + Lahiri R1 method label upfront." },
+        { "n": 3, "x": 58, "y": 415, "text": "Signed-in users can pick an owned saved profile to regenerate." }
+      ]
+    },
+    {
+      "id": "K2",
+      "module": "Kundli",
+      "title": "Review & generate",
+      "layout": "k2",
+      "fields": [],
+      "states": ["ready", "time-unknown-block", "calculating", "provider-timeout", "guest-limit"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 195, "text": "Confirms local time, resolved place, IANA timezone, and Parashari/Lahiri method." },
+        { "n": 2, "x": 58, "y": 385, "text": "Unknown-time warning explains Ascendant/house requirements; Edit preserves inputs." },
+        { "n": 3, "x": 58, "y": 485, "text": "Server-side attempt limit, timeout, and retry states preserve entered data." }
+      ]
+    },
+    {
+      "id": "K3",
+      "module": "Kundli",
+      "title": "Kundli summary & Birth chart (Basic / Chart)",
+      "layout": "k3",
+      "fields": [],
+      "states": ["basic-tab", "north-indian", "south-indian", "from-shortcut", "guest-save-prompt"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 175, "text": "<Name>'s Kundli header + Basic / Chart / Planets / Dasha tabs and North/South chart toggle." },
+        { "n": 2, "x": 280, "y": 295, "text": "Basic tab (Birth Details + Panchang + Avakhada grid) & D1 Rāśi SVG with aria-label equivalent." },
+        { "n": 3, "x": 58, "y": 545, "text": "Ascendant, Moon sign, Nakshatra summary + 'Save birth profile' CTA via H2." }
+      ]
+    },
+    {
+      "id": "K4",
+      "module": "Kundli",
+      "title": "Planets",
+      "layout": "k4",
+      "fields": [],
+      "states": ["default", "row-expanded", "partial-unavailable"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 175, "text": "Shared K3–K5 tab bar preserves chart context." },
+        { "n": 2, "x": 58, "y": 280, "text": "Planet, Sign, and Nakshatra table on desktop (labelled rows on mobile)." },
+        { "n": 3, "x": 58, "y": 430, "text": "Selecting a planet row expands its Nakshatra and placement detail." }
+      ]
+    },
+    {
+      "id": "K5",
+      "module": "Kundli",
+      "title": "Dasha timeline",
+      "layout": "k5",
+      "fields": [],
+      "states": ["default", "period-expanded", "timeline-unavailable"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 230, "text": "Vimshottari Dasha periods with expandable date ranges." },
+        { "n": 2, "x": 58, "y": 410, "text": "Graceful fallback: if Dasha fails, Chart (K3) remains accessible." }
+      ]
+    },
+    {
+      "id": "MT1",
+      "module": "Matching",
+      "title": "Horoscope Matching (Side-by-side)",
+      "layout": "mt1-side-by-side",
+      "fields": [
+        { "name": "name0", "label": "Partner A Name", "type": "text", "required": true },
+        { "name": "date0", "label": "Partner A Date of birth", "type": "date", "required": true },
+        { "name": "time0", "label": "Partner A Time of birth", "type": "time", "required": true },
+        { "name": "place0", "label": "Partner A Place of birth", "type": "autocomplete", "required": true },
+        { "name": "name1", "label": "Partner B Name", "type": "text", "required": true },
+        { "name": "date1", "label": "Partner B Date of birth", "type": "date", "required": true },
+        { "name": "time1", "label": "Partner B Time of birth", "type": "time", "required": true },
+        { "name": "place1", "label": "Partner B Place of birth", "type": "autocomplete", "required": true },
+        { "name": "consent", "label": "Confirm pair, consent & purpose", "type": "checkbox", "required": true }
+      ],
+      "states": ["default", "missing-time-block", "missing-time-warn", "api-timeout"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 175, "text": "Side-by-side Partner A & Partner B input panels (AstroSage layout)." },
+        { "n": 2, "x": 58, "y": 465, "text": "Data-use notice & consent before sending birth details to external Prokerala API." },
+        { "n": 3, "x": 58, "y": 535, "text": "Submit opens the demo result. The planned calculation combines team guidance with the Prokerala API. Reset clears both panels." }
+      ]
+    },
+    {
+      "id": "MT2",
+      "module": "Matching",
+      "title": "Second partner fallback",
+      "layout": "mt1",
+      "fields": [],
+      "states": ["default", "missing-time-warn"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 195, "text": "Alias route returning to side-by-side Partner A & Partner B entry (MT1)." },
+        { "n": 2, "x": 58, "y": 320, "text": "Preserves both partners' entered birth details for Prokerala submission." }
+      ]
+    },
+    {
+      "id": "MT3",
+      "module": "Matching",
+      "title": "Review pair",
+      "layout": "mt3",
+      "fields": [
+        { "name": "confirm", "label": "Confirm pair, consent & purpose", "type": "checkbox", "required": true }
+      ],
+      "states": ["ready", "missing-time-block", "missing-time-warn", "provider-timeout"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 205, "text": "Side-by-side Person A & B cards with individual 'Change' actions." },
+        { "n": 2, "x": 58, "y": 365, "text": "Prokerala field disclosure + data-use / permission confirmation checkbox." },
+        { "n": 3, "x": 58, "y": 455, "text": "Shows both block and warn variants when birth time is missing." }
+      ]
+    },
+    {
+      "id": "MT4",
+      "module": "Matching",
+      "title": "Match summary",
+      "layout": "mt4",
+      "fields": [],
+      "states": ["default", "mangal-dosha-note", "porutham-decision", "provider-timeout-retry"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 215, "text": "Fixed Ashta Kuta example. Approve the team’s matching rules and a worked example using Prokerala calculations." },
+        { "n": 2, "x": 58, "y": 360, "text": "Direct actions to inspect eight factors (MT5) or change pair (MT3)." }
+      ]
+    },
+    {
+      "id": "MT5",
+      "module": "Matching",
+      "title": "Eight matching factors",
+      "layout": "mt5",
+      "fields": [],
+      "states": ["default", "factor-expanded"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 195, "text": "All 8 Koota factors (Varna through Nadi) summing to total score." },
+        { "n": 2, "x": 58, "y": 465, "text": "Expandable factor explanations + 'Change pair' link back to MT3." }
+      ]
+    },
+    {
+      "id": "C1",
+      "module": "Calculator",
+      "title": "Quick calculators",
+      "layout": "c1",
+      "fields": [
+        { "name": "solarDate", "label": "Sun sign birth date", "type": "date", "required": true },
+        { "name": "lifeDate", "label": "Life Path birth date", "type": "date", "required": true }
+      ],
+      "states": ["empty", "computed", "invalid-date"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 195, "text": "Two local browser cards: Western Sun sign and Life Path (11/22/33 kept)." },
+        { "n": 2, "x": 58, "y": 445, "text": "Categorized shortcuts carry entered birth date into Kundli (K1), Numerology (N1), or Matching (MT1)." }
+      ]
+    },
+    {
+      "id": "C2",
+      "module": "Calculator",
+      "title": "Sun sign calculator",
+      "layout": "c-detail",
+      "fields": [
+        { "name": "date", "label": "Birth date", "type": "date", "required": true }
+      ],
+      "states": ["empty", "computed-boundary-note", "invalid-date"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 215, "text": "Date input prefilled from C1; 1 August resolves to Leo." },
+        { "n": 2, "x": 58, "y": 340, "text": "Labels boundary dates as Western tropical calendar estimates." }
+      ]
+    },
+    {
+      "id": "C3",
+      "module": "Calculator",
+      "title": "Life Path calculator",
+      "layout": "c-detail",
+      "fields": [
+        { "name": "date", "label": "Birth date", "type": "date", "required": true }
+      ],
+      "states": ["empty", "master-number-11-22-33", "invalid-date"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 215, "text": "Versioned digit reduction retaining master numbers 11, 22, and 33." },
+        { "n": 2, "x": 58, "y": 360, "text": "'Explore full Numerology' carries date straight into N1." }
+      ]
+    },
+    {
+      "id": "C4",
+      "module": "Calculator",
+      "title": "Chart shortcuts",
+      "layout": "c4",
+      "fields": [],
+      "states": ["default", "date-prefilled"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 215, "text": "Moon sign/Rashi, Ascendant, Nakshatra, Dasha, and Birth Chart route into K1 with date carried." },
+        { "n": 2, "x": 58, "y": 330, "text": "Full Numerology routes to N1; Love match routes to MT1. Phase 2 calculators listed in roadmap." }
+      ]
+    },
+    {
+      "id": "S1",
+      "module": "Stores",
+      "title": "Store home & listing",
+      "layout": "s1",
+      "fields": [],
+      "states": ["all-products", "filtered-category", "empty-category"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 175, "text": "Shop subdomain header with 'Main site' return link and live Cart count." },
+        { "n": 2, "x": 58, "y": 255, "text": "Category tabs (All, Stationery, Art prints, Accessories) + empty state." },
+        { "n": 3, "x": 58, "y": 360, "text": "Product cards with price and direct navigation to S2." }
+      ]
+    },
+    {
+      "id": "S2",
+      "module": "Stores",
+      "title": "Product detail",
+      "layout": "s2",
+      "fields": [
+        { "name": "variant", "label": "Variant", "type": "select", "required": true },
+        { "name": "qty", "label": "Quantity (1–5)", "type": "number", "required": true },
+        { "name": "pinCheck", "label": "6-digit PIN delivery check", "type": "text", "required": false }
+      ],
+      "states": ["in-stock", "sold-out-variant", "pin-serviceable", "pin-unserviceable"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 205, "text": "Product image, description, and unit price." },
+        { "n": 2, "x": 58, "y": 355, "text": "Variant picker + quantity preserved across switches; optional PIN serviceability check." }
+      ]
+    },
+    {
+      "id": "S3",
+      "module": "Stores",
+      "title": "Cart",
+      "layout": "s3",
+      "fields": [],
+      "states": ["populated", "empty", "price-stock-changed"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 205, "text": "Line items with quantity steppers (1–5) and Remove action." },
+        { "n": 2, "x": 58, "y": 385, "text": "Stock/price-change banner disables checkout until user accepts update." }
+      ]
+    },
+    {
+      "id": "S4",
+      "module": "Stores",
+      "title": "Delivery & order review",
+      "layout": "s4",
+      "fields": [
+        { "name": "name", "label": "Contact name", "type": "text", "required": true },
+        { "name": "phone", "label": "Mobile number (10-digit)", "type": "tel", "required": true },
+        { "name": "email", "label": "Order email", "type": "email", "required": true },
+        { "name": "address", "label": "Address line 1", "type": "text", "required": true },
+        { "name": "address2", "label": "Landmark / Line 2 (optional)", "type": "text", "required": false },
+        { "name": "city", "label": "City", "type": "text", "required": true },
+        { "name": "state", "label": "State", "type": "text", "required": true },
+        { "name": "pin", "label": "Postcode (6-digit)", "type": "text", "required": true },
+        { "name": "service", "label": "Delivery option", "type": "select", "required": true },
+        { "name": "invoice", "label": "Invoice name (optional)", "type": "text", "required": false }
+      ],
+      "states": ["default", "unserviceable-postcode", "express-recalculated"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 205, "text": "Contact, 10-digit mobile, split address, and 6-digit PIN (illustrative 60xxxx/62xxxx rule)." },
+        { "n": 2, "x": 58, "y": 425, "text": "Delivery option updates freight + total live; COD/GST awaiting merchant policy." }
+      ]
+    },
+    {
+      "id": "S5",
+      "module": "Stores",
+      "title": "Razorpay Checkout handoff",
+      "layout": "s5",
+      "fields": [],
+      "states": ["ready", "paid", "pending", "failed", "cancelled"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 215, "text": "Server-priced order summary handed off to Razorpay Checkout." },
+        { "n": 2, "x": 58, "y": 360, "text": "Return outcomes: paid, pending verification, failed, or cancelled (preserves cart)." }
+      ]
+    },
+    {
+      "id": "S6",
+      "module": "Stores",
+      "title": "Payment outcome",
+      "layout": "s6",
+      "fields": [],
+      "states": ["paid", "pending-check", "failed-retry", "cancelled"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 215, "text": "Displays order reference, amount, and verified status." },
+        { "n": 2, "x": 58, "y": 355, "text": "Pending state offers 'Check status' polling; failed offers 'Retry checkout'." }
+      ]
+    },
+    {
+      "id": "S7",
+      "module": "Stores",
+      "title": "Order detail & after-sales",
+      "layout": "s7",
+      "fields": [
+        { "name": "reason", "label": "Cancel / return reason", "type": "select", "required": true },
+        { "name": "items", "label": "Selected items", "type": "checkbox-group", "required": true },
+        { "name": "note", "label": "Additional note", "type": "textarea", "required": false }
+      ],
+      "states": ["processing-cancel", "delivered-return", "refund-pending", "refund-completed", "ineligible-support", "guest-secure-link"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 195, "text": "Order items, fulfilment, tracking, invoice, and guest secure-link access." },
+        { "n": 2, "x": 58, "y": 405, "text": "After-sales form: reason, item selection, refund route, and ineligible support path." }
+      ]
+    },
+    {
+      "id": "N1",
+      "module": "Numerology",
+      "title": "Reading details",
+      "layout": "n1",
+      "fields": [
+        { "name": "name", "label": "Name as written", "type": "text", "required": true },
+        { "name": "spelling", "label": "Confirmed Latin/calculation spelling", "type": "text", "required": true },
+        { "name": "date", "label": "Birth date", "type": "date", "required": true }
+      ],
+      "states": ["empty", "prefilled-from-c3", "invalid-input"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 205, "text": "Collects written name + confirmed Latin spelling for Tamil/Hindi names." },
+        { "n": 2, "x": 58, "y": 365, "text": "Birth date prefilled from C3; Pythagorean method disclosed." }
+      ]
+    },
+    {
+      "id": "N2",
+      "module": "Numerology",
+      "title": "Free preview",
+      "layout": "n2",
+      "fields": [],
+      "states": ["free-locked", "subscriber-unlocked"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 205, "text": "Displays local Life Path + Mulank (birth day) numbers from C3/N1." },
+        { "n": 2, "x": 58, "y": 355, "text": "Expression, Soul Urge, and Personality show lock state until subscribed." }
+      ]
+    },
+    {
+      "id": "N3",
+      "module": "Numerology",
+      "title": "Web subscription offer",
+      "layout": "n3",
+      "fields": [],
+      "states": ["monthly-selected", "annual-selected", "signed-out-signin-prompt"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 205, "text": "Shows included 4 sections, proposed price, renewal, and cancellation terms." },
+        { "n": 2, "x": 58, "y": 365, "text": "Actions: Subscribe, Already subscribed? Sign in, and Back to preview." }
+      ]
+    },
+    {
+      "id": "N4",
+      "module": "Numerology",
+      "title": "Purchase status",
+      "layout": "n4",
+      "fields": [],
+      "states": ["pending", "active", "failed", "cancelled"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 215, "text": "Handles pending verification, active entitlement, failed, and cancelled." },
+        { "n": 2, "x": 58, "y": 355, "text": "On verified success, routes back to the originally requested N5 section." }
+      ]
+    },
+    {
+      "id": "N5",
+      "module": "Numerology",
+      "title": "Full reading",
+      "layout": "n5",
+      "fields": [],
+      "states": ["life-path", "expression", "soul-urge", "personality", "unauthorized-redirect"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 195, "text": "Confirmed spelling + Pythagorean method label and 4 reading tabs." },
+        { "n": 2, "x": 58, "y": 315, "text": "Server checks active subscription on every paid request, including direct URLs." }
+      ]
+    },
+    {
+      "id": "N6",
+      "module": "Numerology",
+      "title": "Manage subscription",
+      "layout": "n6",
+      "fields": [],
+      "states": ["active", "cancel-confirm", "ending", "restore-confirm", "expired"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 205, "text": "Displays status, current plan, and access-until date." },
+        { "n": 2, "x": 58, "y": 355, "text": "Cancel/Resume confirmation prompts + expired renewal path." }
+      ]
+    },
+    {
+      "id": "V1",
+      "module": "Vasthu",
+      "title": "Add or choose property",
+      "layout": "v1",
+      "fields": [
+        { "name": "propName", "label": "Property name", "type": "text", "required": true },
+        { "name": "propCity", "label": "City / Location", "type": "text", "required": false }
+      ],
+      "states": ["empty", "added-custom", "sample-selected"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 205, "text": "Users can add their own property (name + optional city) and continue to V2." },
+        { "n": 2, "x": 58, "y": 360, "text": "Saved & sample properties stay selectable below for quick switching." }
+      ]
+    },
+    {
+      "id": "V2",
+      "module": "Vasthu",
+      "title": "Review measurements",
+      "layout": "v2",
+      "fields": [
+        { "name": "propertyType", "label": "Property type", "type": "select", "required": true },
+        { "name": "width", "label": "Plot width", "type": "number", "required": true },
+        { "name": "depth", "label": "Plot depth", "type": "number", "required": true },
+        { "name": "unit", "label": "Units (feet/metres)", "type": "select", "required": true },
+        { "name": "facing", "label": "Building facing", "type": "select", "required": true },
+        { "name": "entrance", "label": "Main entrance", "type": "select", "required": true },
+        { "name": "roomType", "label": "Room type (per row)", "type": "select", "required": true },
+        { "name": "roomDir", "label": "Room direction (per row)", "type": "select", "required": true }
+      ],
+      "states": ["prefilled-missing-dir", "complete", "unknown-blocked", "room-added"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 195, "text": "Property type, rectangular dimensions, building facing, and main entrance direction." },
+        { "n": 2, "x": 58, "y": 365, "text": "Repeatable room rows tagged 'Prefilled' vs 'Entered'; Unknown blocks submit." }
+      ]
+    },
+    {
+      "id": "V3",
+      "module": "Vasthu",
+      "title": "Confirm & submit",
+      "layout": "v3",
+      "fields": [],
+      "states": ["ready", "processing", "provider-unavailable", "retry"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 205, "text": "Summarizes property, facing, room list, and server permission check." },
+        { "n": 2, "x": 58, "y": 385, "text": "Provider-unavailable state retains measurements for immediate retry." }
+      ]
+    },
+    {
+      "id": "V4",
+      "module": "Vasthu",
+      "title": "Illustrative assessment",
+      "layout": "v4",
+      "fields": [],
+      "states": ["default", "room-collapsed"],
+      "callouts": [
+        { "n": 1, "x": 58, "y": 195, "text": "Banner clearly labels output 'Illustrative assessment' (RoxyAPI candidate)." },
+        { "n": 2, "x": 58, "y": 325, "text": "Room-grouped findings trace each result back to measured input & convention." }
+      ]
+    }
+  ],
+  "mobileDeltas": [
+    { "id": "H2", "file": "m-h2-login", "title": "Sign in (Mobile 375px)", "note": "Unified Phone OTP (+91) + Continue with Google; auto-creates account on first login." },
+    { "id": "H5", "file": "m-h5-birth", "title": "Birth details (Mobile 375px)", "note": "Single-column stacked fields; sticky primary CTA." },
+    { "id": "H5", "file": "m-h5-birth-ta", "title": "Birth details · தமிழ் (Mobile 375px)", "note": "Verify Tamil labels (பிறந்த இடம்) & validation wrapping; pair with HTML/CSS Chromium screenshot." },
+    { "id": "K2", "file": "m-k2-review", "title": "Review & generate (Mobile 375px)", "note": "Summary rows stack above full-width Generate & Edit buttons." },
+    { "id": "K4", "file": "m-k4-planets", "title": "Planets (Mobile 375px)", "note": "Desktop table converts to labelled expandable rows." },
+    { "id": "MT1", "file": "m-mt1-matching", "title": "Horoscope Matching (Mobile 375px)", "note": "Side-by-side Partner A & Partner B cards stack 1-column above consent & Submit." },
+    { "id": "MT3", "file": "m-mt3-pair", "title": "Review pair (Mobile 375px)", "note": "Person A & B cards stack vertically above consent & action." },
+    { "id": "MT5", "file": "m-mt5-factors", "title": "Eight matching factors (Mobile 375px)", "note": "Full-width accordion rows with score badges." },
+    { "id": "S1", "file": "m-s1-store", "title": "Store listing (Mobile 375px)", "note": "Horizontal category chips + 1-column product cards." },
+    { "id": "S4", "file": "m-s4-delivery", "title": "Delivery & order review (Mobile 375px)", "note": "Stacked address/postcode fields + order total summary." },
+    { "id": "S7", "file": "m-s7-order", "title": "Order detail & after-sales (Mobile 375px)", "note": "Compact tracking timeline + full-width cancel/return controls." },
+    { "id": "N3", "file": "m-n3-offer", "title": "Web subscription offer (Mobile 375px)", "note": "Plan inclusions stack above full-width Subscribe / Sign in actions." },
+    { "id": "V2", "file": "m-v2-vasthu", "title": "Review measurements (Mobile 375px)", "note": "Plot inputs & repeatable room rows stack 1-column." }
+  ],
+  "handoff": [
+    {
+      "id": "S-handoff",
+      "file": "b-store-handoff",
+      "title": "Store subdomain & Razorpay return flow",
+      "note": "H1/S1 main site → shop.<client-domain> (S2–S4) → Razorpay Checkout (S5) → Verified return (S6–S7)."
+    }
+  ]
+}
