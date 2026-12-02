@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 856" width="1280" height="856" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1280" height="856" fill="#F4F5F8"/>
+  <rect x="1" y="1" width="1278" height="798" rx="10" fill="#FFFFFF" stroke="#2B2F45" stroke-width="1.6"/>
+  <rect x="1" y="1" width="1278" height="38" rx="9" fill="#E6E8F0" stroke="#E6E8F0" stroke-width="1.2"/>
+  <circle cx="22" cy="20" r="5" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/>
+  <circle cx="42" cy="20" r="5" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/>
+  <circle cx="62" cy="20" r="5" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/>
+  <rect x="100" y="8" width="620" height="24" rx="12" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/>
+  <text x="116" y="24" font-size="11.5" font-weight="400" fill="#6B7088" text-anchor="start">astrowisdom.com/first-base-web.html#K3</text>
+  <rect x="1" y="39" width="1278" height="56" rx="0" fill="#FFFEFB" stroke="#E6E8F0" stroke-width="1.2"/>
+  <text x="48" y="73" font-size="17" font-weight="700" fill="#172D35" text-anchor="start">✧ Astro Wisdom</text>
+  <text x="810" y="72" font-size="13" font-weight="400" fill="#2B2F45" text-anchor="start">Explore</text>
+  <text x="886" y="72" font-size="13" font-weight="400" fill="#475E65" text-anchor="start">Pricing</text>
+  <text x="958" y="72" font-size="13" font-weight="400" fill="#475E65" text-anchor="start">Wireframes</text>
+  <text x="1056" y="72" font-size="13" font-weight="400" fill="#475E65" text-anchor="start">My account</text>
+  <rect x="1152" y="54" width="78" height="28" rx="14" fill="#FFFFFF" stroke="#D9DDDA" stroke-width="1.2"/>
+  <text x="1191" y="72" font-size="12" font-weight="400" fill="#475E65" text-anchor="middle">தமிழ்</text>
+  
+  <text x="60" y="124" font-size="12" font-weight="400" fill="#6B7088" text-anchor="start">Explore / Kundli / K3</text>
+  <rect x="60" y="136" width="98" height="26" rx="13" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="109" y="153" font-size="11.5" font-weight="400" fill="#2B2F45" text-anchor="middle">Demo flow</text>
+  <text x="60" y="192" font-size="26" font-weight="800" fill="#172D35" text-anchor="start">Kundli summary &amp; Birth chart (Basic / Chart)</text>
+  <text x="60" y="214" font-size="12.5" font-weight="400" fill="#6B7088" text-anchor="start">Basic (Birth Details, Panchang, Avakhada) &amp; D1 Chart (North/South toggle).</text>
+  <rect x="60" y="232" width="780" height="536" rx="14" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/>
+  
+        <text x="88" y="256" font-size="11.5" font-weight="400" fill="#6B7088" text-anchor="start">Bharathidhasan&#39;s Kundli · 2002-05-06 · 06:00 AM · Sivagangai · Parashari · Lahiri</text>
+        <rect x="88" y="270" width="66" height="26" rx="13" fill="#2B2F45" stroke="#2B2F45" stroke-width="1.2"/><text x="121" y="287" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Basic</text><rect x="162" y="270" width="66" height="26" rx="13" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="195" y="287" font-size="11.5" font-weight="400" fill="#2B2F45" text-anchor="middle">Chart</text><rect x="236" y="270" width="80.6" height="26" rx="13" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="276.3" y="287" font-size="11.5" font-weight="400" fill="#2B2F45" text-anchor="middle">Planets</text><rect x="324.6" y="270" width="66" height="26" rx="13" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="357.6" y="287" font-size="11.5" font-weight="400" fill="#2B2F45" text-anchor="middle">Dasha</text>
+        <rect x="474" y="270" width="94" height="26" rx="13" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="521" y="287" font-size="11.5" font-weight="400" fill="#2B2F45" text-anchor="middle">D1 · D9</text> <rect x="576" y="270" width="112" height="26" rx="13" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="632" y="287" font-size="11.5" font-weight="400" fill="#2B2F45" text-anchor="middle">North Indian</text> <rect x="696" y="270" width="116" height="26" rx="13" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="754" y="287" font-size="11.5" font-weight="400" fill="#2B2F45" text-anchor="middle">South Indian</text>
+        <rect x="88" y="310" width="352" height="166" rx="10" fill="#FFFFFF" stroke="#D9DDDA" stroke-width="1.2"/>
+        <text x="104" y="334" font-size="13.5" font-weight="700" fill="#2B2F45" text-anchor="start">Birth Details</text>
+        <text x="104" y="360" font-size="12.5" font-weight="400" fill="#6B7088" text-anchor="start">Name · Gender</text><text x="424" y="360" font-size="12.5" font-weight="700" fill="#2B2F45" text-anchor="end">Bharathidhasan · Male</text><line x1="104" y1="371" x2="424" y2="371" stroke="#E6E8F0" stroke-width="1.2"/>
+        <text x="104" y="390" font-size="12.5" font-weight="400" fill="#6B7088" text-anchor="start">Lat · Long</text><text x="424" y="390" font-size="12.5" font-weight="700" fill="#2B2F45" text-anchor="end">9.9651 · 78.7204</text><line x1="104" y1="401" x2="424" y2="401" stroke="#E6E8F0" stroke-width="1.2"/>
+        <text x="104" y="420" font-size="12.5" font-weight="400" fill="#6B7088" text-anchor="start">Timezone</text><text x="424" y="420" font-size="12.5" font-weight="700" fill="#2B2F45" text-anchor="end">Asia/Kolkata (GMT +05:30)</text><line x1="104" y1="431" x2="424" y2="431" stroke="#E6E8F0" stroke-width="1.2"/>
+        <rect x="460" y="310" width="352" height="166" rx="10" fill="#FFFFFF" stroke="#D9DDDA" stroke-width="1.2"/>
+        <text x="476" y="334" font-size="13.5" font-weight="700" fill="#2B2F45" text-anchor="start">Panchang</text>
+        <text x="476" y="360" font-size="12.5" font-weight="400" fill="#6B7088" text-anchor="start">Tithi · Yoga</text><text x="796" y="360" font-size="12.5" font-weight="700" fill="#2B2F45" text-anchor="end">Krishna Dashami · Brahma</text><line x1="476" y1="371" x2="796" y2="371" stroke="#E6E8F0" stroke-width="1.2"/>
+        <text x="476" y="390" font-size="12.5" font-weight="400" fill="#6B7088" text-anchor="start">Nakshatra</text><text x="796" y="390" font-size="12.5" font-weight="700" fill="#2B2F45" text-anchor="end">Shatabhisha (Rahu)</text><line x1="476" y1="401" x2="796" y2="401" stroke="#E6E8F0" stroke-width="1.2"/>
+        <text x="476" y="420" font-size="12.5" font-weight="400" fill="#6B7088" text-anchor="start">Ascendant</text><text x="796" y="420" font-size="12.5" font-weight="700" fill="#2B2F45" text-anchor="end">Aries (Mars)</text><line x1="476" y1="431" x2="796" y2="431" stroke="#E6E8F0" stroke-width="1.2"/>
+        <rect x="88" y="490" width="724" height="96" rx="10" fill="#F6F6F1" stroke="#D9DDDA" stroke-width="1.2"/>
+        <text x="104" y="514" font-size="12.5" font-weight="700" fill="#2B2F45" text-anchor="start">Avakhada Details (Varna · Vashya · Yoni · Gan · Nadi · Rashi · Charan · Tatva · Paya)</text>
+        <text x="104" y="544" font-size="12" font-weight="400" fill="#475E65" text-anchor="start">Vaishya · Nara · Ashva · Rakshasa · Adhya · Aquarius · Charan 2 · Air · Copper</text>
+        <rect x="88" y="602" width="194" height="40" rx="10" fill="#F4C24A" stroke="#D9A21E" stroke-width="1.2"/><text x="185" y="626.5" font-size="12.5" font-weight="600" fill="#2B2F45" text-anchor="middle">Save birth profile</text> <rect x="296" y="602" width="146" height="40" rx="10" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="369" y="626.5" font-size="12.5" font-weight="600" fill="#2B2F45" text-anchor="middle">Open D1 Chart</text> <rect x="454" y="602" width="134" height="40" rx="10" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="521" y="626.5" font-size="12.5" font-weight="600" fill="#2B2F45" text-anchor="middle">Download PDF</text>
+      
+  <rect x="864" y="232" width="356" height="200" rx="14" fill="#EDF1ED" stroke="#BAC7C5" stroke-width="1.2"/>
+  <text x="888" y="268" font-size="18" font-weight="700" fill="#172D35" text-anchor="start">Kundli · K3</text>
+  <text x="888" y="294" font-size="12.5" font-weight="400" fill="#475E65" text-anchor="start">Read / action screen</text>
+  <line x1="888" y1="314" x2="1196" y2="314" stroke="#CDD7D1" stroke-width="1.2"/>
+  <text x="888" y="340" font-size="13" font-weight="700" fill="#172D35" text-anchor="start">About this walkthrough</text>
+  <text x="888" y="362" font-size="12" font-weight="400" fill="#475E65" text-anchor="start">Use fictional details. Provider calls, records</text>
+  <text x="888" y="380" font-size="12" font-weight="400" fill="#475E65" text-anchor="start">and payments are simulated in this tab.</text>
+  <rect x="888" y="396" width="124" height="30" rx="10" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="950" y="415.5" font-size="12.5" font-weight="600" fill="#2B2F45" text-anchor="middle">All modules</text>
+  
+  <circle cx="58" cy="175" r="11" fill="#E8590C"/><text x="58" y="179" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text><circle cx="280" cy="295" r="11" fill="#E8590C"/><text x="280" y="299" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text><circle cx="58" cy="545" r="11" fill="#E8590C"/><text x="58" y="549" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <rect x="1" y="804" width="1278" height="46" rx="8" fill="#EEF1F4" stroke="#CBD2DC" stroke-width="1.2"/>
+  <text x="18" y="830" font-size="10.5" font-weight="700" fill="#475E65" text-anchor="start">STATES</text>
+  <rect x="76" y="813" width="158" height="26" rx="13" fill="#172D35" stroke="#172D35" stroke-width="1.2"/><text x="155" y="830" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">basic-tab</text><rect x="244" y="813" width="158" height="26" rx="13" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="323" y="830" font-size="11" font-weight="600" fill="#2B2F45" text-anchor="middle">north-indian</text><rect x="412" y="813" width="158" height="26" rx="13" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="491" y="830" font-size="11" font-weight="600" fill="#2B2F45" text-anchor="middle">south-indian</text><rect x="580" y="813" width="158" height="26" rx="13" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="659" y="830" font-size="11" font-weight="600" fill="#2B2F45" text-anchor="middle">from-shortcut</text><rect x="748" y="813" width="158" height="26" rx="13" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="827" y="830" font-size="11" font-weight="600" fill="#2B2F45" text-anchor="middle">guest-save-prompt</text>
+</svg>

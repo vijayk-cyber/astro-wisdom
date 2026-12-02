@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 820" width="375" height="820" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="375" height="820" fill="#F4F5F8"/>
+  <rect x="6" y="6" width="363" height="766" rx="28" fill="#FFFFFF" stroke="#2B2F45" stroke-width="1.6"/>
+  <text x="26" y="30" font-size="12.5" font-weight="600" fill="#2B2F45" text-anchor="start">9:41</text>
+  <rect x="144" y="12" width="86" height="20" rx="10" fill="#2B2F45" stroke="#2B2F45" stroke-width="1.2"/>
+  <rect x="8" y="44" width="359" height="46" rx="0" fill="#FFFEFB" stroke="#E6E8F0" stroke-width="1.2"/>
+  <text x="24" y="72" font-size="14.5" font-weight="700" fill="#172D35" text-anchor="start">✧ Astro Wisdom</text>
+  <text x="348" y="72" font-size="16" font-weight="400" fill="#475E65" text-anchor="end">☰</text>
+  <text x="24" y="114" font-size="11" font-weight="700" fill="#186756" text-anchor="start">Mobile 375px · V2</text>
+  
+        <text x="24" y="146" font-size="19" font-weight="700" fill="#172D35" text-anchor="start">Measurements (V2)</text>
+        <text x="24" y="170" font-size="11.5" font-weight="600" fill="#475E65" text-anchor="start">Property type *</text><rect x="24" y="177" width="327" height="36" rx="8" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="36" y="200" font-size="12.5" font-weight="400" fill="#2B2F45" text-anchor="start">Residential ▾</text>
+        <text x="24" y="232" font-size="11.5" font-weight="600" fill="#475E65" text-anchor="start">Width *</text><rect x="24" y="239" width="156" height="36" rx="8" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="36" y="262" font-size="12.5" font-weight="400" fill="#2B2F45" text-anchor="start">30</text>
+        <text x="195" y="232" font-size="11.5" font-weight="600" fill="#475E65" text-anchor="start">Depth *</text><rect x="195" y="239" width="156" height="36" rx="8" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="207" y="262" font-size="12.5" font-weight="400" fill="#2B2F45" text-anchor="start">40</text>
+        <text x="24" y="294" font-size="11.5" font-weight="600" fill="#475E65" text-anchor="start">Facing *</text><rect x="24" y="301" width="156" height="36" rx="8" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="36" y="324" font-size="12.5" font-weight="400" fill="#2B2F45" text-anchor="start">East ▾</text>
+        <text x="195" y="294" font-size="11.5" font-weight="600" fill="#475E65" text-anchor="start">Entrance *</text><rect x="195" y="301" width="156" height="36" rx="8" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="207" y="324" font-size="12.5" font-weight="400" fill="#2B2F45" text-anchor="start">East ▾</text>
+        <rect x="24" y="362" width="327" height="118" rx="8" fill="#FFFFFF" stroke="#D9DDDA" stroke-width="1.2"/>
+        <text x="40" y="382" font-size="11" font-weight="400" fill="#B94A2A" text-anchor="start">Prefilled room · direction missing</text>
+        <text x="40" y="392" font-size="11.5" font-weight="600" fill="#475E65" text-anchor="start">Room 1 · Kitchen</text><rect x="40" y="399" width="295" height="36" rx="8" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="52" y="422" font-size="12.5" font-weight="400" fill="#2B2F45" text-anchor="start">Unknown ▾</text>
+        <rect x="24" y="492" width="130" height="34" rx="10" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="89" y="513.5" font-size="12.5" font-weight="600" fill="#2B2F45" text-anchor="middle">+ Add room</text>
+        <rect x="24" y="596" width="327" height="44" rx="10" fill="#F4C24A" stroke="#D9A21E" stroke-width="1.2"/><text x="187.5" y="622.5" font-size="12.5" font-weight="600" fill="#2B2F45" text-anchor="middle">Review assessment</text>
+        <rect x="24" y="650" width="327" height="40" rx="10" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="187.5" y="674.5" font-size="12.5" font-weight="600" fill="#2B2F45" text-anchor="middle">Back</text>
+      
+  <circle cx="346" cy="174" r="11" fill="#E8590C"/><text x="346" y="178" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <circle cx="346" cy="596" r="11" fill="#E8590C"/><text x="346" y="600" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <rect x="6" y="778" width="363" height="36" rx="8" fill="#EEF1F4" stroke="#CBD2DC" stroke-width="1.2"/>
+  <text x="18" y="800" font-size="10.5" font-weight="400" fill="#475E65" text-anchor="start">Plot inputs &amp; repeatable room rows stack 1-column.</text>
+</svg>

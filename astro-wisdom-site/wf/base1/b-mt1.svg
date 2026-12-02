@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 856" width="1280" height="856" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1280" height="856" fill="#F4F5F8"/>
+  <rect x="1" y="1" width="1278" height="798" rx="10" fill="#FFFFFF" stroke="#2B2F45" stroke-width="1.6"/>
+  <rect x="1" y="1" width="1278" height="38" rx="9" fill="#E6E8F0" stroke="#E6E8F0" stroke-width="1.2"/>
+  <circle cx="22" cy="20" r="5" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/>
+  <circle cx="42" cy="20" r="5" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/>
+  <circle cx="62" cy="20" r="5" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/>
+  <rect x="100" y="8" width="620" height="24" rx="12" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/>
+  <text x="116" y="24" font-size="11.5" font-weight="400" fill="#6B7088" text-anchor="start">astrowisdom.com/first-base-web.html#MT1</text>
+  <rect x="1" y="39" width="1278" height="56" rx="0" fill="#FFFEFB" stroke="#E6E8F0" stroke-width="1.2"/>
+  <text x="48" y="73" font-size="17" font-weight="700" fill="#172D35" text-anchor="start">✧ Astro Wisdom</text>
+  <text x="810" y="72" font-size="13" font-weight="400" fill="#2B2F45" text-anchor="start">Explore</text>
+  <text x="886" y="72" font-size="13" font-weight="400" fill="#475E65" text-anchor="start">Pricing</text>
+  <text x="958" y="72" font-size="13" font-weight="400" fill="#475E65" text-anchor="start">Wireframes</text>
+  <text x="1056" y="72" font-size="13" font-weight="400" fill="#475E65" text-anchor="start">My account</text>
+  <rect x="1152" y="54" width="78" height="28" rx="14" fill="#FFFFFF" stroke="#D9DDDA" stroke-width="1.2"/>
+  <text x="1191" y="72" font-size="12" font-weight="400" fill="#475E65" text-anchor="middle">தமிழ்</text>
+  
+  <text x="60" y="124" font-size="12" font-weight="400" fill="#6B7088" text-anchor="start">Explore / Matching / MT1</text>
+  <rect x="60" y="136" width="98" height="26" rx="13" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="109" y="153" font-size="11.5" font-weight="400" fill="#2B2F45" text-anchor="middle">Demo flow</text>
+  <text x="60" y="192" font-size="26" font-weight="800" fill="#172D35" text-anchor="start">Horoscope Matching (Side-by-side)</text>
+  <text x="60" y="214" font-size="12.5" font-weight="400" fill="#6B7088" text-anchor="start">Enter both partners’ details. Planned calculation uses team guidance and the Prokerala API.</text>
+  <rect x="60" y="232" width="780" height="536" rx="14" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/>
+  
+        <rect x="88" y="250" width="352" height="266" rx="10" fill="#F6F6F1" stroke="#D9DDDA" stroke-width="1.2"/>
+        <text x="104" y="276" font-size="13.5" font-weight="700" fill="#C48A0A" text-anchor="start">Partner A (Boy / Person 1)</text>
+        <text x="104" y="294" font-size="11.5" font-weight="600" fill="#475E65" text-anchor="start">Name *</text><rect x="104" y="301" width="320" height="36" rx="8" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="116" y="324" font-size="12.5" font-weight="400" fill="#2B2F45" text-anchor="start">Ananya R.</text>
+        <text x="104" y="356" font-size="11.5" font-weight="600" fill="#475E65" text-anchor="start">DOB *</text><rect x="104" y="363" width="154" height="36" rx="8" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="116" y="386" font-size="12.5" font-weight="400" fill="#2B2F45" text-anchor="start">1995-08-01</text>
+        <text x="270" y="356" font-size="11.5" font-weight="600" fill="#475E65" text-anchor="start">Time *</text><rect x="270" y="363" width="154" height="36" rx="8" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="282" y="386" font-size="12.5" font-weight="400" fill="#2B2F45" text-anchor="start">08:20</text>
+        <text x="104" y="418" font-size="11.5" font-weight="600" fill="#475E65" text-anchor="start">Place *</text><rect x="104" y="425" width="320" height="36" rx="8" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="116" y="448" font-size="12.5" font-weight="400" fill="#2B2F45" text-anchor="start">Chennai, TN, IN</text>
+        <rect x="460" y="250" width="352" height="266" rx="10" fill="#F6F6F1" stroke="#D9DDDA" stroke-width="1.2"/>
+        <text x="476" y="276" font-size="13.5" font-weight="700" fill="#186756" text-anchor="start">Partner B (Girl / Person 2)</text>
+        <text x="476" y="294" font-size="11.5" font-weight="600" fill="#475E65" text-anchor="start">Name *</text><rect x="476" y="301" width="320" height="36" rx="8" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="488" y="324" font-size="12.5" font-weight="400" fill="#2B2F45" text-anchor="start">Kiran S.</text>
+        <text x="476" y="356" font-size="11.5" font-weight="600" fill="#475E65" text-anchor="start">DOB *</text><rect x="476" y="363" width="154" height="36" rx="8" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="488" y="386" font-size="12.5" font-weight="400" fill="#2B2F45" text-anchor="start">1992-02-12</text>
+        <text x="642" y="356" font-size="11.5" font-weight="600" fill="#475E65" text-anchor="start">Time *</text><rect x="642" y="363" width="154" height="36" rx="8" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="654" y="386" font-size="12.5" font-weight="400" fill="#2B2F45" text-anchor="start">12:10</text>
+        <text x="476" y="418" font-size="11.5" font-weight="600" fill="#475E65" text-anchor="start">Place *</text><rect x="476" y="425" width="320" height="36" rx="8" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="488" y="448" font-size="12.5" font-weight="400" fill="#2B2F45" text-anchor="start">Madurai, TN, IN</text>
+        <rect x="88" y="526" width="724" height="36" rx="8" fill="#FFF8EA" stroke="#E8B86A" stroke-width="1.2"/><rect x="88" y="526" width="4" height="36" rx="2" fill="#E8B86A" stroke="none" stroke-width="0"/><text x="104" y="548" font-size="12" font-weight="500" fill="#2B2F45" text-anchor="start">Sends entered birth details to external Prokerala API.</text>
+        <rect x="88" y="574" width="18" height="18" rx="4" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/> <text x="114" y="588" font-size="12" font-weight="600" fill="#2B2F45" text-anchor="start">Confirm pair details, consent &amp; purpose *</text>
+        <rect x="88" y="604" width="148" height="40" rx="10" fill="#F4C24A" stroke="#D9A21E" stroke-width="1.2"/><text x="162" y="628.5" font-size="12.5" font-weight="600" fill="#2B2F45" text-anchor="middle">Submit → MT4</text> <rect x="248" y="604" width="110" height="40" rx="10" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="303" y="628.5" font-size="12.5" font-weight="600" fill="#2B2F45" text-anchor="middle">Reset</text>
+      
+  <rect x="864" y="232" width="356" height="200" rx="14" fill="#EDF1ED" stroke="#BAC7C5" stroke-width="1.2"/>
+  <text x="888" y="268" font-size="18" font-weight="700" fill="#172D35" text-anchor="start">Matching · MT1</text>
+  <text x="888" y="294" font-size="12.5" font-weight="400" fill="#475E65" text-anchor="start">9 form field(s) documented</text>
+  <line x1="888" y1="314" x2="1196" y2="314" stroke="#CDD7D1" stroke-width="1.2"/>
+  <text x="888" y="340" font-size="13" font-weight="700" fill="#172D35" text-anchor="start">About this walkthrough</text>
+  <text x="888" y="362" font-size="12" font-weight="400" fill="#475E65" text-anchor="start">Use fictional details. Provider calls, records</text>
+  <text x="888" y="380" font-size="12" font-weight="400" fill="#475E65" text-anchor="start">and payments are simulated in this tab.</text>
+  <rect x="888" y="396" width="124" height="30" rx="10" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="950" y="415.5" font-size="12.5" font-weight="600" fill="#2B2F45" text-anchor="middle">All modules</text>
+  
+  <circle cx="58" cy="175" r="11" fill="#E8590C"/><text x="58" y="179" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text><circle cx="58" cy="465" r="11" fill="#E8590C"/><text x="58" y="469" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text><circle cx="58" cy="535" r="11" fill="#E8590C"/><text x="58" y="539" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <rect x="1" y="804" width="1278" height="46" rx="8" fill="#EEF1F4" stroke="#CBD2DC" stroke-width="1.2"/>
+  <text x="18" y="830" font-size="10.5" font-weight="700" fill="#475E65" text-anchor="start">STATES</text>
+  <rect x="76" y="813" width="158" height="26" rx="13" fill="#172D35" stroke="#172D35" stroke-width="1.2"/><text x="155" y="830" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">default</text><rect x="244" y="813" width="158" height="26" rx="13" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="323" y="830" font-size="11" font-weight="600" fill="#2B2F45" text-anchor="middle">missing-time-block</text><rect x="412" y="813" width="158" height="26" rx="13" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="491" y="830" font-size="11" font-weight="600" fill="#2B2F45" text-anchor="middle">missing-time-warn</text><rect x="580" y="813" width="158" height="26" rx="13" fill="#FFFFFF" stroke="#9AA0B4" stroke-width="1.2"/><text x="659" y="830" font-size="11" font-weight="600" fill="#2B2F45" text-anchor="middle">api-timeout</text>
+</svg>
